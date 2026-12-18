@@ -1,0 +1,14 @@
+fastapi
+uvicorn
+pydantic
+scikit-learn
+pandas
+joblib
+requests
+python-dotenv
+numpy
+pillow
+xgboost
+# Optional heavy ML dependencies (uncomment if needed; prophet is not imported in main.py):
+tensorflow
+# prophet==1.1.5
